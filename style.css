@@ -2,7 +2,7 @@ body{
   background-color: aliceblue;
 }
 .a{
-  background-image: url("../bh.jpg");
+  background-image: url("bh.jpg");
   background-position: center;
   background-size: cover;
   align-content:center;
